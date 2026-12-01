@@ -1,6 +1,6 @@
 ---
 tipo: inicio
-actualizado: 2026-11-09
+actualizado: 2026-12-01
 ---
 
 # 🧠 Bóveda de Zaryel
@@ -8,18 +8,22 @@ actualizado: 2026-11-09
 Cerebro central de todos mis proyectos. Aquí vive lo que decidimos, lo que está pendiente y lo que viene.
 
 ## Proyectos activos
-- [[Andtalia]] · joyería, web e inauguración del local
+- [[Andtalia]] · joyería, web, panel y Andtalia Estudio
 - [[KAFIT]] · reorganización del Café & Fit Bar
 - [[Futura apertura]] · idea a largo plazo
 - [[Plataforma de negocios]] · sistema todo-en-uno para negocios
-- [[Agencia]] · abrir y sostener negocios, la mano silenciosa
+- [[Agencia]] · Bastidor, abrir y sostener negocios sin dar la cara
+- [[YouTube]] · fábrica de canales sin mostrar la cara
 
 ## En pausa
 - [[ZK Licores]]
 - [[Perfumería]]
 
 ## Sistema
-- [[Cómo trabajamos]] · los 3 chats y el ciclo de trabajo
+- [[Tablero]] · el estado de todo en una página (empieza aquí)
+- [[Cómo trabajamos]] · el sistema Mando
+- [[Paquetes]] · qué se entrega completo en cada pedido
+- Partes diarios en la carpeta `Mando/Partes`
 - [[Revisión semanal]] · máximo 3 prioridades por semana
 - [[Conectores]] · herramientas conectadas
 - [[Bandeja]] · ideas sueltas por ordenar

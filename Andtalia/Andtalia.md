@@ -147,3 +147,15 @@ Ver [[Inauguración Andtalia]].
 - [ ] Claude, con visto bueno: armar las páginas de colección en una rama aparte (2026-11-15)
 - [ ] Vitrina viva: Zaryel la prueba en su iPad y su iPhone y la aprueba (2026-11-14)
 - [ ] Claude, con visto bueno: unir la Vitrina viva a main cuidando el pie sin NIT, los videos de portada y la rama de temporadas (2026-11-14)
+
+---
+
+## Estado al 2026-12-01 (lo agregó Claude)
+- **Nombre:** «Andtalia Joyería» (razón social ANDTALIA JOYERIA S.A.S., solo para trámites). Instagram @andtaliajoyeria; TikTok @andtaliajoyeria.
+- **Eslogan:** «Joyas que iluminan cada momento.» El hashtag #BrillaConAndtalia está descartado.
+- **WhatsApp de la tienda:** 322 726 5495. Local: Calle 78 #53-70, Local 63, C.C. Country Plaza. Lunes a sábado, 9:30 a. m. a 7:00 p. m.
+- **Apps propias:** panel en mando.andtalia.com (ventas, pedidos, caja, oro, separados, gastos, metas, equipo, catálogo, vitrinas) y tienda en andtalia.com, ambos en el repo `mzxryel/andtalia-web`. **Andtalia Estudio** (estudio.andtalia.com, repo `mzxryel/andtalia-estudio`) para las fotos y los videos del equipo, todo en Cloudflare gratis.
+- **Datos:** Supabase, proyecto «Andtalia» (`oezipeuyamyzqrxfupuo`).
+- **Web nueva:** concepto «La Fundición: del sol a la noche», con el gramo de oro del día y el precio explicado de cada joya.
+- **Regla de videos:** símbolo A + diamante centrado debajo de la joya durante todo el video, y cierre oficial del reel del reloj. Nunca música con derechos de autor.
+- **Reporta al Mando cada mañana** (ver [[Tablero]]).
