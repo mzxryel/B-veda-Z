@@ -123,7 +123,9 @@ Ver [[Inauguración Andtalia]].
 - **Contenido al 2026-12-02:** 352 archivos (296 listos y 56 a medias, subidos por María y Taty entre el 20 y el 24 de nov), 51 categorías, 444 archivos del Drive vinculados, 6 plantillas de prompt y 0 publicaciones.
 - **Riesgo:** el código de la app no está en GitHub; `mzxryel/andtalia-estudio` solo tiene el README, que además está desactualizado.
 - [ ] Subir el código de Andtalia Estudio a GitHub desde la sesión de la Mac (2026-12-02)
-- [ ] Revisar las 56 subidas que quedaron a medias (2026-12-02)
+- **Diagnóstico de las 56 a medias (2026-12-02):** todas vienen del importador del Drive y ninguna llegó a R2. Son 55 fotos HEIC (fotos de iPhone) y 1 video MOV. Ninguna foto HEIC se ha importado bien nunca, así que el importador no sabe manejar ese formato. Los originales siguen a salvo en el Drive.
+- **Código encontrado:** el servidor de la app (Worker `andtalia-estudio`) se puede leer desde Cloudflare. Las pantallas de la app y el programa que importa del Drive solo existen en la Mac.
+- [ ] Arreglar el importador para fotos HEIC y volver a importar las 56; antes hay que quitar sus fichas vacías, porque si no el importador las salta como repetidas (2026-12-02)
 
 ## Pendientes
 - [ ] Activar llaves de Bold y conectar pagos

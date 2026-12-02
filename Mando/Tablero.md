@@ -1,6 +1,6 @@
 ---
 tipo: tablero
-actualizado: 2026-12-01
+actualizado: 2026-12-02
 ---
 
 # 🎛️ Tablero del Mando
@@ -10,7 +10,7 @@ Todos los negocios y proyectos de Zaryel en una sola página. Claude actualiza c
 ## Reportan cada mañana
 | Proyecto | Estado | Lo último | Próximo paso |
 |---|---|---|---|
-| [[Andtalia]] · joyería de sus papás | 🟢 Activo | 2026-12-01 · Panel propio (mando.andtalia.com) para ventas, pedidos, caja, oro, separados, gastos, metas y catálogo. Andtalia Estudio (estudio.andtalia.com) en construcción para fotos y videos | Terminar la app y la web nueva «La Fundición» |
+| [[Andtalia]] · joyería de sus papás | 🟢 Activo | 2026-12-01 · Panel propio (mando.andtalia.com) para ventas, pedidos, caja, oro, separados, gastos, metas y catálogo. Andtalia Estudio (estudio.andtalia.com) ya funciona: 296 archivos listos y 56 fotos HEIC atascadas en el importador (2026-12-02) | Subir el código de Estudio a GitHub y arreglar el importador de HEIC (necesita la Mac encendida); terminar la web «La Fundición» |
 
 ## El Mando los conoce (sin reporte diario)
 | Proyecto | Estado | Lo último | Próximo paso |
