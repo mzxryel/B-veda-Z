@@ -116,6 +116,15 @@ Ver [[Inauguración Andtalia]].
   - Mando no lleva Analytics.
   - ⚠️ En Analytics quedaron **dos compras de prueba de $1.500.000** ("AND-W-1", "Cadena prueba"). No son ventas reales y Google no deja borrarlas.
 
+## Andtalia Estudio
+*Revisado por Claude el 2026-12-02.*
+
+- **Estado:** publicado y funcionando en https://estudio.andtalia.com (Worker `andtalia-estudio` en Cloudflare, con D1 y R2 `andtalia-estudio`). El importador vive en importar.andtalia.com.
+- **Contenido al 2026-12-02:** 352 archivos (296 listos y 56 a medias, subidos por María y Taty entre el 20 y el 24 de nov), 51 categorías, 444 archivos del Drive vinculados, 6 plantillas de prompt y 0 publicaciones.
+- **Riesgo:** el código de la app no está en GitHub; `mzxryel/andtalia-estudio` solo tiene el README, que además está desactualizado.
+- [ ] Subir el código de Andtalia Estudio a GitHub desde la sesión de la Mac (2026-12-02)
+- [ ] Revisar las 56 subidas que quedaron a medias (2026-12-02)
+
 ## Pendientes
 - [ ] Activar llaves de Bold y conectar pagos
 - [ ] Crear cuenta en Alegra y conectar factura electrónica
